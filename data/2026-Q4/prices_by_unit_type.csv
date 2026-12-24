@@ -1,0 +1,10 @@
+edition,city,city_ru,type,type_ru,projects,units,median_area_sqm,median_price_thb
+2026-Q4,Pattaya,Паттайя,Studio,Студия,17,1949,26,3770000
+2026-Q4,Pattaya,Паттайя,1 bedroom,1 спальня,29,3719,38,5490000
+2026-Q4,Pattaya,Паттайя,2 bedrooms,2 спальни,29,995,68,9990000
+2026-Q4,Pattaya,Паттайя,3 bedrooms,3 спальни,11,106,134,21000000
+2026-Q4,Phuket,Пхукет,Studio,Студия,4,297,29,4060000
+2026-Q4,Phuket,Пхукет,1 bedroom,1 спальня,9,691,35,6440000
+2026-Q4,Phuket,Пхукет,2 bedrooms,2 спальни,8,115,59,10740000
+2026-Q4,Phuket,Пхукет,3 bedrooms,3 спальни,3,53,94,13400000
+2026-Q4,Bangkok,Бангкок,1 bedroom,1 спальня,3,214,27,3640000

@@ -1,0 +1,285 @@
+{
+  "edition": "2026-Q4",
+  "as_of": "2026-12-23",
+  "price_lists_from": "2026-10-08",
+  "price_lists_to": "2026-12-16",
+  "currency": "THB",
+  "source": "Thai Residence, https://thai-residence.com",
+  "license": "CC-BY-4.0",
+  "projects": 43,
+  "units": 8536,
+  "tables": {
+    "prices_by_city": [
+      {
+        "city": "Phuket",
+        "city_ru": "Пхукет",
+        "projects": 9,
+        "units": 1326,
+        "median_thb_sqm_by_project": 145000,
+        "median_thb_sqm_by_unit": 140000,
+        "lowest_project_median": 113000,
+        "highest_project_median": 203000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "projects": 31,
+        "units": 6847,
+        "median_thb_sqm_by_project": 144000,
+        "median_thb_sqm_by_unit": 150000,
+        "lowest_project_median": 87000,
+        "highest_project_median": 326000
+      },
+      {
+        "city": "Bangkok",
+        "city_ru": "Бангкок",
+        "projects": 3,
+        "units": 363,
+        "median_thb_sqm_by_project": 142000,
+        "median_thb_sqm_by_unit": 181000,
+        "lowest_project_median": 94000,
+        "highest_project_median": 193000
+      }
+    ],
+    "prices_by_district": [
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "district": "Wongamat",
+        "district_ru": "Вонгамат",
+        "projects": 3,
+        "units": 313,
+        "median_thb_sqm_by_project": 261000,
+        "median_thb_sqm_by_unit": 262000,
+        "lowest_project_median": 131000,
+        "highest_project_median": 326000
+      },
+      {
+        "city": "Phuket",
+        "city_ru": "Пхукет",
+        "district": "West coast, Bang Tao to Karon",
+        "district_ru": "Западный берег, от Банг Тао до Карона",
+        "projects": 5,
+        "units": 575,
+        "median_thb_sqm_by_project": 181000,
+        "median_thb_sqm_by_unit": 170000,
+        "lowest_project_median": 141000,
+        "highest_project_median": 203000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "district": "Jomtien",
+        "district_ru": "Джомтьен",
+        "projects": 13,
+        "units": 3324,
+        "median_thb_sqm_by_project": 158000,
+        "median_thb_sqm_by_unit": 147000,
+        "lowest_project_median": 87000,
+        "highest_project_median": 212000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "district": "Central Pattaya",
+        "district_ru": "Центральная Паттайя",
+        "projects": 7,
+        "units": 2336,
+        "median_thb_sqm_by_project": 138000,
+        "median_thb_sqm_by_unit": 150000,
+        "lowest_project_median": 113000,
+        "highest_project_median": 202000
+      },
+      {
+        "city": "Phuket",
+        "city_ru": "Пхукет",
+        "district": "South, Rawai to Chalong",
+        "district_ru": "Юг, от Раваи до Чалонга",
+        "projects": 4,
+        "units": 751,
+        "median_thb_sqm_by_project": 131000,
+        "median_thb_sqm_by_unit": 119000,
+        "lowest_project_median": 113000,
+        "highest_project_median": 185000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "district": "Pratumnak",
+        "district_ru": "Пратамнак",
+        "projects": 3,
+        "units": 593,
+        "median_thb_sqm_by_project": 130000,
+        "median_thb_sqm_by_unit": 160000,
+        "lowest_project_median": 126000,
+        "highest_project_median": 260000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "district": "Na Jomtien",
+        "district_ru": "На Джомтьен",
+        "projects": 3,
+        "units": 48,
+        "median_thb_sqm_by_project": 101000,
+        "median_thb_sqm_by_unit": 100000,
+        "lowest_project_median": 98000,
+        "highest_project_median": 205000
+      }
+    ],
+    "prices_by_unit_type": [
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "type": "Studio",
+        "type_ru": "Студия",
+        "projects": 17,
+        "units": 1949,
+        "median_area_sqm": 26,
+        "median_price_thb": 3770000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "type": "1 bedroom",
+        "type_ru": "1 спальня",
+        "projects": 29,
+        "units": 3719,
+        "median_area_sqm": 38,
+        "median_price_thb": 5490000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "type": "2 bedrooms",
+        "type_ru": "2 спальни",
+        "projects": 29,
+        "units": 995,
+        "median_area_sqm": 68,
+        "median_price_thb": 9990000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "type": "3 bedrooms",
+        "type_ru": "3 спальни",
+        "projects": 11,
+        "units": 106,
+        "median_area_sqm": 134,
+        "median_price_thb": 21000000
+      },
+      {
+        "city": "Phuket",
+        "city_ru": "Пхукет",
+        "type": "Studio",
+        "type_ru": "Студия",
+        "projects": 4,
+        "units": 297,
+        "median_area_sqm": 29,
+        "median_price_thb": 4060000
+      },
+      {
+        "city": "Phuket",
+        "city_ru": "Пхукет",
+        "type": "1 bedroom",
+        "type_ru": "1 спальня",
+        "projects": 9,
+        "units": 691,
+        "median_area_sqm": 35,
+        "median_price_thb": 6440000
+      },
+      {
+        "city": "Phuket",
+        "city_ru": "Пхукет",
+        "type": "2 bedrooms",
+        "type_ru": "2 спальни",
+        "projects": 8,
+        "units": 115,
+        "median_area_sqm": 59,
+        "median_price_thb": 10740000
+      },
+      {
+        "city": "Phuket",
+        "city_ru": "Пхукет",
+        "type": "3 bedrooms",
+        "type_ru": "3 спальни",
+        "projects": 3,
+        "units": 53,
+        "median_area_sqm": 94,
+        "median_price_thb": 13400000
+      },
+      {
+        "city": "Bangkok",
+        "city_ru": "Бангкок",
+        "type": "1 bedroom",
+        "type_ru": "1 спальня",
+        "projects": 3,
+        "units": 214,
+        "median_area_sqm": 27,
+        "median_price_thb": 3640000
+      }
+    ],
+    "prices_by_distance_to_sea": [
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "distance_to_sea_m": "0-500",
+        "projects": 8,
+        "units": 782,
+        "median_thb_sqm_by_project": 154000,
+        "median_thb_sqm_by_unit": 176000,
+        "lowest_project_median": 98000,
+        "highest_project_median": 326000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "distance_to_sea_m": "501-1000",
+        "projects": 14,
+        "units": 3805,
+        "median_thb_sqm_by_project": 145000,
+        "median_thb_sqm_by_unit": 150000,
+        "lowest_project_median": 113000,
+        "highest_project_median": 261000
+      },
+      {
+        "city": "Pattaya",
+        "city_ru": "Паттайя",
+        "distance_to_sea_m": "1001+",
+        "projects": 9,
+        "units": 2260,
+        "median_thb_sqm_by_project": 130000,
+        "median_thb_sqm_by_unit": 150000,
+        "lowest_project_median": 87000,
+        "highest_project_median": 260000
+      }
+    ],
+    "market_indicators": [
+      {
+        "indicator": "thai_quota_discount_pct",
+        "median": 13.4,
+        "lowest_project": 5,
+        "highest_project": 26.4,
+        "projects": 11,
+        "units": 1924
+      },
+      {
+        "indicator": "price_change_per_floor_pct",
+        "median": 0.85,
+        "lowest_project": -3.11,
+        "highest_project": 5.46,
+        "projects": 38,
+        "units": 8191
+      }
+    ],
+    "payment_terms": [
+      {
+        "projects": 78,
+        "fixed_term": 42,
+        "stages": 18,
+        "other_or_unknown": 18,
+        "median_term_months": 36
+      }
+    ]
+  }
+}

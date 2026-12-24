@@ -1,0 +1,4 @@
+edition,city,city_ru,projects,units,median_thb_sqm_by_project,median_thb_sqm_by_unit,lowest_project_median,highest_project_median
+2026-Q4,Phuket,Пхукет,9,1326,145000,140000,113000,203000
+2026-Q4,Pattaya,Паттайя,31,6847,144000,150000,87000,326000
+2026-Q4,Bangkok,Бангкок,3,363,142000,181000,94000,193000

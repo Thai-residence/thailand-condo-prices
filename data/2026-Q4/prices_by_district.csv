@@ -1,0 +1,8 @@
+edition,city,city_ru,district,district_ru,projects,units,median_thb_sqm_by_project,median_thb_sqm_by_unit,lowest_project_median,highest_project_median
+2026-Q4,Pattaya,Паттайя,Wongamat,Вонгамат,3,313,261000,262000,131000,326000
+2026-Q4,Phuket,Пхукет,"West coast, Bang Tao to Karon","Западный берег, от Банг Тао до Карона",5,575,181000,170000,141000,203000
+2026-Q4,Pattaya,Паттайя,Jomtien,Джомтьен,13,3324,158000,147000,87000,212000
+2026-Q4,Pattaya,Паттайя,Central Pattaya,Центральная Паттайя,7,2336,138000,150000,113000,202000
+2026-Q4,Phuket,Пхукет,"South, Rawai to Chalong","Юг, от Раваи до Чалонга",4,751,131000,119000,113000,185000
+2026-Q4,Pattaya,Паттайя,Pratumnak,Пратамнак,3,593,130000,160000,126000,260000
+2026-Q4,Pattaya,Паттайя,Na Jomtien,На Джомтьен,3,48,101000,100000,98000,205000

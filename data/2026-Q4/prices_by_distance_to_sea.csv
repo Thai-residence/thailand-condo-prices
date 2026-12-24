@@ -1,0 +1,4 @@
+edition,city,city_ru,distance_to_sea_m,projects,units,median_thb_sqm_by_project,median_thb_sqm_by_unit,lowest_project_median,highest_project_median
+2026-Q4,Pattaya,Паттайя,0-500,8,782,154000,176000,98000,326000
+2026-Q4,Pattaya,Паттайя,501-1000,14,3805,145000,150000,113000,261000
+2026-Q4,Pattaya,Паттайя,1001+,9,2260,130000,150000,87000,260000
