@@ -74,6 +74,6 @@ These are asking prices, not transaction prices. The sample covers projects in t
 
 The data is free to use, including commercially, under [CC BY 4.0](LICENSE). Please credit the source:
 
-> Thai Residence, "Condo prices in Pattaya, Phuket and Bangkok", Q4 2026, https://thai-residence.com
+> Thai Residence, "Condo prices in Pattaya, Phuket and Bangkok", Q4 2026, https://thai-residence.com/en
 
-Prepared by [Thai Residence](https://thai-residence.com), a real estate agency in Pattaya.
+Prepared by [Thai Residence](https://thai-residence.com/en), a real estate agency in Pattaya.
